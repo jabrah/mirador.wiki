@@ -47,7 +47,7 @@ this.workspace = new $.Workspace({
 });
 ...
 ```
-4) **workspace.js** :: From the workspace, the configuration must be handed off to each window object as needed. This can be done from the _addWindow_ function
+4) **workspace.js** :: From the workspace, the configuration must be handed off to each window object as needed. This can be done from the _addWindow_ function. Note, the property can also be added to the _windowConfig_ object passed into this function. This method of directly adding it into the function will mean it is applied to all windows in this Mirador instance, without regard to the source of the new window request.
 
 ``` javascript
 addWindow: function(windowConfig) {
